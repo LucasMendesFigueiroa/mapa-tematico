@@ -62,7 +62,7 @@ PREVIA = RAIZ / "docs/previa_layout"
 
 # ---------------------------------------------------------------- autoria
 # Preencha com os nomes do grupo: o texto entra no rodape das duas paginas.
-AUTORES = "Lucas Mendes"
+AUTORES = "Lucas Mendes Figueiroa (19.2.8979)"
 DISCIPLINA = ("CSI803 – Banco de Dados Geográficos – UFOP/DECSI "
               "– Prof. Bruno R. Monteiro")
 
