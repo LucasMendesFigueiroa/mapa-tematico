@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Até onde chegou o javali — mapa interativo</title>
+
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div>
+    <h1>Até onde chegou o javali</h1>
+    <p class="subtitulo" id="subtitulo"></p>
+  </div>
+  <div class="numeros" id="numeros"></div>
+</header>
+
+<div class="corpo">
+  <aside class="painel">
+    <section class="bloco">
+      <h2>Camadas</h2>
+      <label class="opcao">
+        <input type="checkbox" id="cb-municipios" checked>
+        Municípios com registro
+      </label>
+      <label class="opcao">
+        <input type="checkbox" id="cb-pontos" checked>
+        Ocorrências (pontos)
+      </label>
+      <label class="opcao">
+        <input type="checkbox" id="cb-densidade">
+        Densidade por UF
+      </label>
+    </section>
+
+    <section class="bloco">
+      <h2>Primeiro registro no município</h2>
+      <p class="ajuda">Clique numa classe para filtrar o mapa.</p>
+      <ul class="legenda" id="legenda-decadas"></ul>
+    </section>
+
+    <section class="bloco" id="bloco-densidade" hidden>
+      <h2>Registros por 10 mil km²</h2>
+      <ul class="legenda" id="legenda-densidade"></ul>
+    </section>
+
+    <section class="bloco">
+      <h2>Período</h2>
+      <p class="ajuda">
+        Mostra as ocorrências registradas até
+        <strong id="rotulo-ano"></strong>.
+      </p>
+      <input type="range" id="ano" step="1">
+      <div class="faixa"><span id="ano-min"></span><span id="ano-max"></span></div>
+      <p class="contagem" id="contagem"></p>
+    </section>
+
+    <section class="bloco">
+      <h2>Fonte</h2>
+      <p class="ajuda" id="fonte"></p>
+      <p class="ajuda">
+        Mesma base do mapa impresso
+        (<code>entrega/mapa-tematico-javali.pdf</code>): as cores e as classes
+        vêm do <code>meta.json</code> gerado pelo pipeline.
+      </p>
+    </section>
+  </aside>
+
+  <main id="mapa"></main>
+</div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="dados/dados.js"></script>
+<script src="js/mapa.js"></script>
+</body>
+</html>

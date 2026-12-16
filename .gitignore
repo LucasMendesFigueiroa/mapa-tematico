@@ -1,0 +1,19 @@
+# Dados brutos: refazíveis com scripts/01 e scripts/02; a proveniência
+# (URL, data, bytes, SHA-256) fica versionada e permite conferi-los.
+dados/brutos/*
+!dados/brutos/PROVENIENCIA.md
+!dados/brutos/gbif_datasets.json
+
+# Arquivos temporários do QGIS e do Python
+*.qgz~
+*.qgs~
+*.gpkg-journal
+*.gpkg-wal
+*.gpkg-shm
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

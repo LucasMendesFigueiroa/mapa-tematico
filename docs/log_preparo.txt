@@ -1,0 +1,53 @@
+========================================================================
+CSI803 - mapa tematico do javali - log do preparo (E2)
+Executado em: 2026-12-15 15:35:06 UTC
+========================================================================
+
+[1] Ocorrencias do GBIF
+Ocorrencias no arquivo bruto .................   1936
+  - duplicatas de gbifID .....................      0
+  - registros de ausencia (ABSENT) ...........      0
+  - sem coordenada ...........................      0
+  - sem ano de registro ......................      8
+  - ano fora de 2000-2026 .....................      0
+  - incerteza posicional > 10 km .............     17
+Ocorrencias apos a limpeza ...................   1911
+
+[2] Unidades espaciais de referencia (IBGE)
+Municipios na malha ..........................   5570
+Municipios na lista de localidades ...........   5571
+  (a lista inclui Brasilia-DF, que na malha e a propria UF)
+  geometrias invalidas reparadas em municipio ......    3
+UFs (por dissolucao dos municipios) ..........     27
+Conferencia de area contra a malha oficial de UFs: diferenca maxima 0.38% (DF), media 0.05%
+
+[3] Cruzamento espacial ponto-em-poligono (predicado 'within')
+  pontos fora de qualquer municipio ............    1
+    gbifID 6510362211: (-31.43342, -51.98873) stateProvince='Rio Grande do Sul'
+    (coordenada no mar ou alem da fronteira; excluidos da base)
+Ocorrencias georreferenciadas a municipio ....   1910
+Municipios distintos com registro ............    233
+UFs distintas com registro ...................     18
+
+[4] Agregacao espacial por municipio e por UF
+Municipios com registro ......................    233  (4.2% do pais)
+  primeiro registro em 2000-2009 ..................    6
+  primeiro registro em 2010-2019 ..................  131
+  primeiro registro em 2020-2029 ..................   96
+UFs com ao menos um registro .................     18
+  MS:  670 registros,  18.75/10 mil km2, primeiro em 2001
+  SP:  418 registros,  16.77/10 mil km2, primeiro em 2005
+  SC:  356 registros,  37.12/10 mil km2, primeiro em 2008
+  RS:  178 registros,   6.62/10 mil km2, primeiro em 2005
+  MG:  108 registros,   1.82/10 mil km2, primeiro em 2011
+  PR:   71 registros,   3.56/10 mil km2, primeiro em 2011
+
+[5] Escrita do GeoPackage
+  camada ocorrencia           1910 feicoes  ['Point']  EPSG:4674
+  camada municipio            5570 feicoes  ['MultiPolygon']  EPSG:4674
+  camada municipio_javali      233 feicoes  ['MultiPolygon']  EPSG:4674
+  camada uf                     27 feicoes  ['MultiPolygon']  EPSG:4674
+  tabela dominio_base_registro      8 linhas   (sem geometria)
+  tabela dominio_decada          3 linhas   (sem geometria)
+
+GeoPackage: dados\tratados\javali.gpkg (14.1 MB)

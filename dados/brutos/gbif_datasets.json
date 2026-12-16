@@ -1,0 +1,128 @@
+[
+  {
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "titulo": "iNaturalist Research-grade Observations",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "iNaturalist.org",
+    "citacao": "iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/ab3s5x"
+  },
+  {
+    "datasetKey": "5a659248-1f70-11e3-b2c5-00145eb45e9a",
+    "titulo": "Mammal Collection (MHNG-MAMO) of Muséum d'histoire naturelle de Genève",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "Swiss Natural History Collections - SwissNatColl",
+    "citacao": "Muséum d'histoire naturelle de Genève (2026). Mammal Collection (MHNG-MAMO) of Muséum d'histoire naturelle de Genève. Swiss Natural History Collections - SwissNatColl. Occurrence dataset https://doi.org/10.15468/lwu4fj accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/lwu4fj"
+  },
+  {
+    "datasetKey": "65908f95-5ab6-48d9-bf6d-6da274ed730e",
+    "titulo": "Global Roadkill Data: a dataset on terrestrial vertebrate mortality caused by collision with vehicles (Opportunistic Records)",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "CIBIO (Research Center in Biodiversity and Genetic Resources) Portugal",
+    "citacao": "Grilo C, Neves T, Bates J, le Roux A, Medrano-Vizcaíno P, Quaranta M, Silva I, Soanes K, Wang Y, Abate S, Abra F, Aldaz-Cedeño S, Alencar P, Almeida M, Alves M, Alves P, Ambrozio-Assis A, Ament R, Andrášik R, Araguillin E, Araújo D, Araujo-Quintero A, Arca-Rubio J, Arianejad M, Armas C, Arnold E, Ascensão F, Azhar B, Baek S, Bajpai H, Bakaloudis D, Balbino- Silva A, Balestrieri A, Balestrieri R, Bansal U, Barbraud C, Barg A, Barrientos R, Barth P, Bartonička T, Basdara S, Basile M, Bastianelli M, Batista G, Baxter-Gilbert J, Beduschi J, Behera S, Bélanger-Smith K, Belkacem M, Benedetti Y, Benitez-Badillo G, Betlhoff J, Beulahbah A, Bezerra A, Bíl M, Blamires D, Bogoni J, Bontzorlos V, Borzee A, Boves T, Bovo A, Boyle S, Bretaud J, Bueno C, Bukombe J, Bülbül U, Butti M J, Cabrera-García M, Cacciali P, Camacho C, Campos A, Campos J, Canal D, Canova L, Canul Chuc P, Caravaggi A, Carlson B, Carmona G, Cartes J, Carvalho F, Castelazo-Calva V, Castillo H, Ceron K, Cervantes-Huerta R, Červinka J, Chala D, Charney N D, Chatfield M, Cherem J, Chruszcz B, Çiçek K, Cícha V, Cicort-Lucaciu A, Clevenger A, Colino-Rabanal V, Collinson W, Colombo P, Costa A, Costa G, Costa J, Costa-Silva A, Covaciu-Marcov S, Cove M, Crandall K A, Crane M, Crivellari L, Cunha A, Cunha H, Cunha M, Cupșa D, D'Amico M, Das J, de Barros K, de los Reyes Lara L, Delgado J, Desai S, Desbiez A, Desrochers A, Dias R, Dias T, Duengkae P, Duľa M, Durán-Antonio J, Engleder T, Ernst M, Failla M, Faiz A, Falaschi M, Fantacini F, Ferenți S, Ferreira M, Ferrer M, Filho R, Filius J, Fischer P, Foltête J, Fontes M, Franch M, Freire M, Fyumagwa R, Gallego-García D, Gálvez D, Gama-Campillo L, Garcia N, García-Carrasco J, Garriga N, Gavril V, Geller I, Georgiadis L, Gherghel I, Girardet X, Gohlke S, Gomides S, Gounaris N, González-Calderón A, González-Gallina A, Gordillo-Chávez E, Green-Barber J, Gunson K, Haileselasie T, Hamici F, Hannibal W, Hariohay K M, Hazrati M, Heber S, Heiermann D, Hernandez A, Herrmann M, Heurich M, Hidalgo-Mihart M, Hooft P, Huck S, Huijser M, Husby M, Jaeger J, Jakubas D, Janík T, Jarrín-V P, Jirků M, Joshi N, Joshi R, Juilliard R, Junior M, Junior W, Kaczmarski M, Kang W, Karthick P, Karthick S, Karunarathna S, Karuppusamy S, Kassie A, Keken Z, Kellermann A, Kelly E, Khandakar N, Kindel A, Knitter D, Koç-Gür H, Kolenda K, Konstiotis V, Kontos K, Koroboki I B, Kotsonas E, Kubeček J, Kummoo W, Kušta T, Lagala F, Lahkar B, Langbein J, Lapadula S, Larreátegui-Palma M, Lazaridou D, Lazarus M, Leal C, LeClair G, Lee S, Lehn C, Leite L, Leona Princy J, Leontiou S, Lermen I, Lesbarrères D, Li Q, Litskas V, Litzgus J, Liu Y, Llorente Cabrera G, Loehr V, Lopes E, Lord I, Loukaki-Gountara E, Ludgate R, Luna-Ruíz R, Lyamuya R, Machado F, Machado R, Macías-González M, MacPherson J, Magioli M, Manenti R, Manhas A, Marchesini R, Marko A, Marneweck D, Martínez J, Martínez-Freiría F, Martins L, Masenga E, Mata-Zayas E, Mattia D, Mattisson J, Mayadunnage S, Mayer M, McLennan M, Mdaki M, Melenciuc R, Melo F, Melo F, Meneguz P, Menezes J, Menger T, Mesfin M, Meza-Joya F, Miranda J, Miyamoto A, Moguel-Ordóñez E, Mohammadi A, Montori A, Morelli F, Moreno-Baez M, Moreno-Rueda G, Moriano R, Moura A, Mulualem G, Mundy C, Mwakalebe G, Mysłajek R, Najafi-Majd E, Nasir A, Navarro S, Neda B, Nelli L, Neudert J, Nieuwenhuis M, Nkwabi A, Nowak S, Old J, Oliveira- Santos L, Oliveira D, Oliveira G, Oliveira J, Oliveira S, Orozco-Valor P, Orsi M, Ortega Z, Ottburg F, Özcan A, Özkan H, Paansri P, Pacheco-Figueroa C, Parmelee J, Patterson-Abrolat C, Pease B, Pereira A, Pereira D, Pereira J, Pereira J, Pereira K, Pereira M, Perelló M, Peters W, Piguave-Anchundia O, Pither R, Plante J, Plodowski G, Pop D, Prakash L, Qashqaei A, Quiles P, Rai A, Ramos E, Rascon N, Rassati G, Read K, Redinger J, Revilla E, Ribeiro P, Ribeiro Y, Riley J, Rocha D, Rocha L, Rocha V, Rodrigues R, Rodríguez A, Rodríguez B, Rojas-Soto O, Rolheiser M, Román J, Romportl D, Rosa C, Røskaft E, Ryś M, Sá G, Sachet J, Sacramento E, Saenz J, Sahlean T, Saito E, Salas J, Šálek M, Samson A, Sanjar A, Santacruz M, Santhoshkumar P, Santiago-Plata V, Santos A, Santos X, Sarasola J H, Sarıkurt S, Savini T, Sayers S, Schalk C, Schmidt G, Seburn D, Sedoník J, Seijas A, Sekiama M, Sforza S, Sharma B, Shrestha B, Sidooski R, Sillero N, Silva A, Silva A, Silva D, Silva E, Slomp D, Soofi M, Sosa R, Souza M, Souza W, Spanowicz A, Stanciu C, Stannard H, Sternberg M, Stonecipher G, Strugariu A, Suksavate W, Surasinghe T, Swanepoel L, Swarts H, Tamanha S, Teampanpong J, Teferi M, Teixeira F, Tejera G, Teles L, Tesfahunegny W, Thompson B, Tizzani P, Trakimas G, Umetsu R, Utsa P, Vadodariya V, Valdez-Leal J, Valerio F, van der Grift E, van der Hoek Y, Vasava A, Velázquez N, Velo-Antón G, Vianna V, Vidotto-Magnoni A, Vogiatzakis I, Wale M, Watari Y, Williams S, Winter M, Woo D, Yabu M, Yadav P, Yahya M, Yogui D, Zaharia R, Zakaria S, Zank C, Zanzini A, Zeferino G, Zenere J, Zocche J, Zoel L, Zotos S, Guinard E (2026). Global Roadkill Data: a dataset on terrestrial vertebrate mortality caused by collision with vehicles (Opportunistic Records). Version 1.8. CIBIO (Research Center in Biodiversity and Genetic Resources) Portugal. Occurrence dataset https://doi.org/10.1038/s41597-024-04207-x accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.1038/s41597-024-04207-x"
+  },
+  {
+    "datasetKey": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+    "titulo": "NABU|naturgucker",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "naturgucker.de",
+    "citacao": "naturgucker.de. NABU|naturgucker. Occurrence dataset https://doi.org/10.15468/uc1apo accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/uc1apo"
+  },
+  {
+    "datasetKey": "780b82b2-a855-4e4e-ae32-abbe69e0381b",
+    "titulo": "Brandt Meio Ambiente - Monitoramento da mastofauna terrestre - Usina Hidrelétrica de São Simão",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Brandt Meio Ambiente Ltda",
+    "citacao": "Gaiga de Morais A P, Fadel R, Biodiversidade H (2025). Brandt Meio Ambiente - Monitoramento da mastofauna terrestre - Usina Hidrelétrica de São Simão. Version 1.6. Brandt Meio Ambiente Ltda. Sampling event dataset https://doi.org/10.15468/yx3nvr accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/yx3nvr"
+  },
+  {
+    "datasetKey": "78f7dcfe-c780-42e2-aee9-b89a360f10e9",
+    "titulo": "PELD - MANP | Amostragem de Mamíferos em reflorestamentos e fragmentos de floresta estacional semidecidual, norte do Paraná, Brasil",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Universidade Estadual de Londrina (UEL)",
+    "citacao": "Cavalheiro A L (2026). PELD - MANP | Amostragem de Mamíferos em reflorestamentos e fragmentos de floresta estacional semidecidual, norte do Paraná, Brasil. Version 2.5. Universidade Estadual de Londrina (UEL). Sampling event dataset https://doi.org/10.71819/qgw6en accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.71819/qgw6en"
+  },
+  {
+    "datasetKey": "8a863029-f435-446a-821e-275f4f641165",
+    "titulo": "Observation.org, Nature data from around the World",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Observation.org",
+    "citacao": "Observation.org (2026). Observation.org, Nature data from around the World. Occurrence dataset https://doi.org/10.15468/5nilie accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/5nilie"
+  },
+  {
+    "datasetKey": "8cc8f167-d9eb-4b50-905a-34895bb13325",
+    "titulo": "ZUEC-MAM - Coleção de Mamíferos do Museu de Zoologia da UNICAMP",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Universidade Estadual de Campinas",
+    "citacao": "Sazima I (2026). ZUEC-MAM - Coleção de Mamíferos do Museu de Zoologia da UNICAMP. Version 1.122. Universidade Estadual de Campinas. Occurrence dataset https://doi.org/10.15468/yqhyqe accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/yqhyqe"
+  },
+  {
+    "datasetKey": "c1c5ef4b-8309-4f04-9247-3f7644260c85",
+    "titulo": "Occurrences in SinBiota",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Programa BIOTA/FAPESP - The Virtual Institute of Biodiversity",
+    "citacao": "Salim J A (2022). Occurrences in SinBiota. Version 1.1. Programa BIOTA/FAPESP - The Virtual Institute of Biodiversity. Occurrence dataset https://doi.org/10.15468/kjbp3w accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/kjbp3w"
+  },
+  {
+    "datasetKey": "d3b6cb30-0a64-4f82-91ea-0bb14637ee17",
+    "titulo": "Global Roadkill Data: a dataset on terrestrial vertebrate mortality caused by collision with vehicles (Systematic Records)",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "CIBIO (Research Center in Biodiversity and Genetic Resources) Portugal",
+    "citacao": "Grilo C, Neves T, Bates J, le Roux A, Medrano-Vizcaíno P, Quaranta M, Silva I, Soanes K, Wang Y, Abate S, Abra F, Aldaz-Cedeño S, Alencar P, Almeida M, Alves M, Alves P, Ambrozio-Assis A, Ament R, Andrášik R, Araguillin E, Araújo D, Araujo-Quintero A, Arca-Rubio J, Arianejad M, Armas C, Arnold E, Ascensão F, Azhar B, Baek S, Bajpai H, Bakaloudis D, Balbino- Silva A, Balestrieri A, Balestrieri R, Bansal U, Barbraud C, Barg A, Barrientos R, Barth P, Bartonička T, Basdara S, Basile M, Bastianelli M, Batista G, Baxter-Gilbert J, Beduschi J, Behera S, Bélanger-Smith K, Belkacem M, Benedetti Y, Benitez-Badillo G, Betlhoff J, Beulahbah A, Bezerra A, Bíl M, Blamires D, Bogoni J, Bontzorlos V, Borzee A, Boves T, Bovo A, Boyle S, Bretaud J, Bueno C, Bukombe J, Bülbül U, Butti M J, Cabrera-García M, Cacciali P, Camacho C, Campos A, Campos J, Canal D, Canova L, Canul Chuc P, Caravaggi A, Carlson B, Carmona G, Cartes J, Carvalho F, Castelazo-Calva V, Castillo H, Ceron K, Cervantes-Huerta R, Červinka J, Chala D, Charney N D, Chatfield M, Cherem J, Chruszcz B, Çiçek K, Cícha V, Cicort-Lucaciu A, Clevenger A, Colino-Rabanal V, Collinson W, Colombo P, Costa A, Costa G, Costa J, Costa-Silva A, Covaciu-Marcov S, Cove M, Crandall K A, Crane M, Crivellari L, Cunha A, Cunha H, Cunha M, Cupșa D, D'Amico M, Das J, de Barros K, de los Reyes Lara L, Delgado J, Desai S, Desbiez A, Desrochers A, Dias R, Dias T, Duengkae P, Duľa M, Durán-Antonio J, Engleder T, Ernst M, Failla M, Faiz A, Falaschi M, Fantacini F, Ferenți S, Ferreira M, Ferrer M, Filho R, Filius J, Fischer P, Foltête J, Fontes M, Franch M, Freire M, Fyumagwa R, Gallego-García D, Gálvez D, Gama-Campillo L, Garcia N, García-Carrasco J, Garriga N, Gavril V, Geller I, Georgiadis L, Gherghel I, Girardet X, Gohlke S, Gomides S, Gounaris N, González-Calderón A, González-Gallina A, Gordillo-Chávez E, Green-Barber J, Gunson K, Haileselasie T, Hamici F, Hannibal W, Hariohay K M, Hazrati M, Heber S, Heiermann D, Hernandez A, Herrmann M, Heurich M, Hidalgo-Mihart M, Hooft P, Huck S, Huijser M, Husby M, Jaeger J, Jakubas D, Janík T, Jarrín-V P, Jirků M, Joshi N, Joshi R, Juilliard R, Junior M, Junior W, Kaczmarski M, Kang W, Karthick P, Karthick S, Karunarathna S, Karuppusamy S, Kassie A, Keken Z, Kellermann A, Kelly E, Khandakar N, Kindel A, Knitter D, Koç-Gür H, Kolenda K, Konstiotis V, Kontos K, Koroboki I B, Kotsonas E, Kubeček J, Kummoo W, Kušta T, Lagala F, Lahkar B, Langbein J, Lapadula S, Larreátegui-Palma M, Lazaridou D, Lazarus M, Leal C, LeClair G, Lee S, Lehn C, Leite L, Leona Princy J, Leontiou S, Lermen I, Lesbarrères D, Li Q, Litskas V, Litzgus J, Liu Y, Llorente Cabrera G, Loehr V, Lopes E, Lord I, Loukaki-Gountara E, Ludgate R, Luna-Ruíz R, Lyamuya R, Machado F, Machado R, Macías-González M, MacPherson J, Magioli M, Manenti R, Manhas A, Marchesini R, Marko A, Marneweck D, Martínez J, Martínez-Freiría F, Martins L, Masenga E, Mata-Zayas E, Mattia D, Mattisson J, Mayadunnage S, Mayer M, McLennan M, Mdaki M, Melenciuc R, Melo F, Melo F, Meneguz P, Menezes J, Menger T, Mesfin M, Meza-Joya F, Miranda J, Miyamoto A, Moguel-Ordóñez E, Mohammadi A, Montori A, Morelli F, Moreno-Baez M, Moreno-Rueda G, Moriano R, Moura A, Mulualem G, Mundy C, Mwakalebe G, Mysłajek R, Najafi-Majd E, Nasir A, Navarro S, Neda B, Nelli L, Neudert J, Nieuwenhuis M, Nkwabi A, Nowak S, Old J, Oliveira- Santos L, Oliveira D, Oliveira G, Oliveira J, Oliveira S, Orozco-Valor P, Orsi M, Ortega Z, Ottburg F, Özcan A, Özkan H, Paansri P, Pacheco-Figueroa C, Parmelee J, Patterson-Abrolat C, Pease B, Pereira A, Pereira D, Pereira J, Pereira J, Pereira K, Pereira M, Perelló M, Peters W, Piguave-Anchundia O, Pither R, Plante J, Plodowski G, Pop D, Prakash L, Qashqaei A, Quiles P, Rai A, Ramos E, Rascon N, Rassati G, Read K, Redinger J, Revilla E, Ribeiro P, Ribeiro Y, Riley J, Rocha D, Rocha L, Rocha V, Rodrigues R, Rodríguez A, Rodríguez B, Rojas-Soto O, Rolheiser M, Román J, Romportl D, Rosa C, Røskaft E, Ryś M, Sá G, Sachet J, Sacramento E, Saenz J, Sahlean T, Saito E, Salas J, Šálek M, Samson A, Sanjar A, Santacruz M, Santhoshkumar P, Santiago-Plata V, Santos A, Santos X, Sarasola J H, Sarıkurt S, Savini T, Sayers S, Schalk C, Schmidt G, Seburn D, Sedoník J, Seijas A, Sekiama M, Sforza S, Sharma B, Shrestha B, Sidooski R, Sillero N, Silva A, Silva A, Silva D, Silva E, Slomp D, Soofi M, Sosa R, Souza M, Souza W, Spanowicz A, Stanciu C, Stannard H, Sternberg M, Stonecipher G, Strugariu A, Suksavate W, Surasinghe T, Swanepoel L, Swarts H, Tamanha S, Teampanpong J, Teferi M, Teixeira F, Tejera G, Teles L, Tesfahunegny W, Thompson B, Tizzani P, Trakimas G, Umetsu R, Utsa P, Vadodariya V, Valdez-Leal J, Valerio F, van der Grift E, van der Hoek Y, Vasava A, Velázquez N, Velo-Antón G, Vianna V, Vidotto-Magnoni A, Vogiatzakis I, Wale M, Watari Y, Williams S, Winter M, Woo D, Yabu M, Yadav P, Yahya M, Yogui D, Zaharia R, Zakaria S, Zank C, Zanzini A, Zeferino G, Zenere J, Zocche J, Zoel L, Zotos S, Guinard E (2026). Global Roadkill Data: a dataset on terrestrial vertebrate mortality caused by collision with vehicles (Systematic Records). Version 1.10. CIBIO (Research Center in Biodiversity and Genetic Resources) Portugal. Sampling event dataset https://doi.org/10.1038/s41597-024-04207-x accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.1038/s41597-024-04207-x"
+  },
+  {
+    "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2",
+    "titulo": "INSDC Sequences",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "European Nucleotide Archive (EMBL-EBI)",
+    "citacao": "European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2026). INSDC Sequences. Version 1.196. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/sbmztx accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/sbmztx"
+  },
+  {
+    "datasetKey": "fd69f9f2-65fd-4593-a380-a2a07adde9e5",
+    "titulo": "Onçafari | Registros de vertebrados terrestres por armadilhas fotográficas nas Fazendas Vera Lúcia e Barra Mansa, Pantanal, Mato Grosso do Sul, Brasil",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Onçafari",
+    "citacao": "Rampim L, Prange C, Ponzio M, Brito M, Del Prete R, Oliveira R N (2026). Onçafari | Registros de vertebrados terrestres por armadilhas fotográficas nas Fazendas Vera Lúcia e Barra Mansa, Pantanal, Mato Grosso do Sul, Brasil. Onçafari. Occurrence dataset https://doi.org/10.71819/6xv7hq accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.71819/6xv7hq"
+  },
+  {
+    "datasetKey": "fe7657bc-aa54-4b5d-b084-f5c91275ad62",
+    "titulo": "Inventário da Fauna do Município de Araraquara",
+    "licenca": "CC BY-NC 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "publicador": "Sistema de Informação sobre a Biodiversidade Brasileira - SiBBr",
+    "citacao": "Barbosa J H, Fernandes P F, Aparecido R M B (2025). Inventário da Fauna do Município de Araraquara. Version 1.15. Sistema de Informação sobre a Biodiversidade Brasileira - SiBBr. Occurrence dataset https://doi.org/10.15468/k6ezkv accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.15468/k6ezkv"
+  },
+  {
+    "datasetKey": "ffe38a37-d659-4b1a-a935-5a5264e3cc0a",
+    "titulo": "ICMBio | Dados de ocorrência de espécies do Sistema de Autorização e Informações de Biodiversidade (SISBio) do ICMBio",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "publicador": "Instituto Chico Mendes de Conservação da Biodiversidade - ICMBIO",
+    "citacao": "COPEG C D P E G D I S B (2026). ICMBio | Dados de ocorrência de espécies do Sistema de Autorização e Informações de Biodiversidade (SISBio) do ICMBio. Version 2.3. Instituto Chico Mendes de Conservação da Biodiversidade - ICMBIO. Occurrence dataset https://doi.org/10.71819/wrldzz accessed via GBIF.org on 2026-12-15.",
+    "doi": "10.71819/wrldzz"
+  }
+]

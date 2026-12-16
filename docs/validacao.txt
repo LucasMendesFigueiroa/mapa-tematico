@@ -1,0 +1,58 @@
+========================================================================
+CSI803 - mapa tematico do javali - validacao da base (E3)
+Executado em: 2026-12-15 15:35:19 UTC
+Arquivo: dados/tratados/javali.gpkg (14.1 MB)
+========================================================================
+
+[1] Estrutura declarada no GeoPackage
+  [OK  ] camadas esperadas presentes
+  [OK  ] ocorrencia: geometria POINT, SRID 4674
+  [OK  ] municipio: geometria MULTIPOLYGON, SRID 4674
+  [OK  ] municipio_javali: geometria MULTIPOLYGON, SRID 4674
+  [OK  ] uf: geometria MULTIPOLYGON, SRID 4674
+  [OK  ] dominio_base_registro: registrada como tabela de atributos
+  [OK  ] dominio_decada: registrada como tabela de atributos
+
+[2] Geometria
+  [OK  ] ocorrencia: 1910 feicoes, 0 nulas, 0 vazias, 0 invalidas
+  [OK  ] municipio: 5570 feicoes, 0 nulas, 0 vazias, 0 invalidas
+  [OK  ] municipio_javali: 233 feicoes, 0 nulas, 0 vazias, 0 invalidas
+  [OK  ] uf: 27 feicoes, 0 nulas, 0 vazias, 0 invalidas
+
+[3] Atributos obrigatorios e dominios
+  [OK  ] ocorrencia: sem nulo em id_ocorrencia, cod_municipio, sigla_uf, ano, decada, base_registro
+  [OK  ] municipio: sem nulo em cod_municipio, nome_municipio, sigla_uf, area_km2
+  [OK  ] municipio_javali: sem nulo em cod_municipio, n_registros, ano_primeiro, ano_ultimo, decada_primeiro
+  [OK  ] uf: sem nulo em cod_uf, sigla_uf, nome_uf, area_km2, n_registros
+  [OK  ] ocorrencia.id_ocorrencia unico
+  [OK  ] municipio.cod_municipio unico
+  [OK  ] ocorrencia.base_registro dentro do dominio
+  [OK  ] decada / decada_primeiro dentro do dominio
+  [OK  ] ocorrencia.ano entre 2000 e 2026 (observado 2001-2026)
+  [OK  ] municipio_javali: ano_primeiro <= ano_ultimo
+  [OK  ] municipio_javali: n_registros >= 1
+
+[4] Integridade referencial
+  [OK  ] ocorrencia.cod_municipio -> municipio
+  [OK  ] municipio_javali.cod_municipio -> municipio
+  [OK  ] ocorrencia.sigla_uf -> uf
+
+[5] Restricoes de integridade espacial
+  [OK  ] toda ocorrencia esta dentro do seu municipio (1910/1910)
+  [OK  ] toda ocorrencia esta dentro da sua UF (1910/1910)
+
+[6] Coerencia das agregacoes
+  [OK  ] soma de municipio_javali.n_registros == feicoes de ocorrencia (1910 == 1910)
+  [OK  ] soma de uf.n_registros == feicoes de ocorrencia (1910 == 1910)
+  [OK  ] soma de uf.n_municipios == municipio (5570 == 5570)
+  [OK  ] soma de uf.n_municipios_com_registro == municipio_javali (233 == 233)
+  [OK  ] contagem por UF confere com os pontos
+  [OK  ] municipio_javali.ano_primeiro == min(ocorrencia.ano)
+
+[7] Conferencia com a fonte
+  [OK  ] linhas no bruto (1936) >= feicoes tratadas (1910)
+  [OK  ] total atual na API do GBIF (1936) == linhas no bruto (1936)
+
+========================================================================
+RESULTADO: TUDO OK
+========================================================================

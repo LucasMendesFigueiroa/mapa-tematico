@@ -1,0 +1,82 @@
+{
+  "gerado_em": "2026-12-15 15:35:52 UTC",
+  "titulo": "Até onde chegou o javali",
+  "subtitulo": "Ano do primeiro registro de Sus scrofa por município, 2001–2026",
+  "fonte": "Ocorrências: GBIF (Sus scrofa, Brasil). Unidades espaciais: IBGE, malhas v3.",
+  "n_ocorrencias": 1910,
+  "n_municipios": 233,
+  "n_ufs_com_registro": 18,
+  "ano_min": 2001,
+  "ano_max": 2026,
+  "decadas": [
+    {
+      "codigo": "2000-2009",
+      "cor": "#9dc8f7",
+      "rotulo": "até 2009",
+      "n_municipios": 6
+    },
+    {
+      "codigo": "2010-2019",
+      "cor": "#338ced",
+      "rotulo": "entre 2010 e 2019",
+      "n_municipios": 131
+    },
+    {
+      "codigo": "2020-2029",
+      "cor": "#0f4a96",
+      "rotulo": "de 2020 em diante",
+      "n_municipios": 96
+    }
+  ],
+  "classes_densidade": [
+    {
+      "ate": 0.0,
+      "cor": "#f4f4f4",
+      "rotulo": "sem registro"
+    },
+    {
+      "ate": 1.0,
+      "cor": "#fde3d1",
+      "rotulo": "menos de 1"
+    },
+    {
+      "ate": 5.0,
+      "cor": "#f9b184",
+      "rotulo": "de 1 a 5"
+    },
+    {
+      "ate": 20.0,
+      "cor": "#f47230",
+      "rotulo": "de 5 a 20"
+    },
+    {
+      "ate": 1000000000.0,
+      "cor": "#b8470f",
+      "rotulo": "20 ou mais"
+    }
+  ],
+  "cor_ponto": "#f47230",
+  "serie_anual": {
+    "2001": 1,
+    "2005": 2,
+    "2008": 2,
+    "2009": 462,
+    "2010": 5,
+    "2011": 13,
+    "2012": 53,
+    "2013": 85,
+    "2014": 118,
+    "2015": 131,
+    "2016": 85,
+    "2017": 89,
+    "2018": 73,
+    "2019": 246,
+    "2020": 125,
+    "2021": 246,
+    "2022": 44,
+    "2023": 56,
+    "2024": 18,
+    "2025": 27,
+    "2026": 29
+  }
+}

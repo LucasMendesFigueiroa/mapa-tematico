@@ -1,0 +1,95 @@
+/* CSI803 - mapa tematico do javali - visualizador web
+   Paleta igual a do mapa impresso: azul sequencial para a decada do primeiro
+   registro, laranja para as ocorrencias. */
+:root {
+  --tinta: #191919;
+  --tinta-fraca: #666666;
+  --linha: #e2e2e2;
+  --fundo: #ffffff;
+  --fundo-painel: #fafafa;
+  --azul: #0f4a96;
+  --laranja: #f47230;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--tinta);
+  background: var(--fundo);
+}
+
+.topo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--linha);
+}
+
+.topo h1 { margin: 0; font-size: 20px; letter-spacing: -0.2px; }
+.subtitulo { margin: 4px 0 0; font-size: 13px; color: var(--tinta-fraca); }
+
+.numeros { display: flex; gap: 22px; }
+.numeros .valor { font-size: 20px; font-weight: bold; color: var(--azul); }
+.numeros .rotulo { font-size: 11px; color: var(--tinta-fraca); }
+
+.corpo { display: flex; height: calc(100vh - 64px); }
+
+.painel {
+  width: 290px;
+  flex: none;
+  overflow-y: auto;
+  padding: 16px;
+  background: var(--fundo-painel);
+  border-right: 1px solid var(--linha);
+}
+
+.bloco { margin-bottom: 20px; }
+.bloco h2 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--tinta-fraca);
+}
+
+.opcao { display: block; font-size: 13px; margin-bottom: 6px; cursor: pointer; }
+.ajuda { margin: 0 0 8px; font-size: 12px; color: var(--tinta-fraca); line-height: 1.45; }
+.contagem { margin: 8px 0 0; font-size: 12px; }
+
+.legenda { list-style: none; margin: 0; padding: 0; }
+.legenda li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+.legenda li.clicavel { cursor: pointer; }
+.legenda li.clicavel:hover { background: #efefef; }
+.legenda li.apagada { opacity: 0.35; }
+.legenda .amostra {
+  width: 18px;
+  height: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+  flex: none;
+}
+.legenda .amostra.ponto { border-radius: 50%; width: 12px; }
+.legenda .quantos { margin-left: auto; font-size: 11px; color: var(--tinta-fraca); }
+
+input[type="range"] { width: 100%; accent-color: var(--azul); }
+.faixa { display: flex; justify-content: space-between; font-size: 11px; color: var(--tinta-fraca); }
+
+#mapa { flex: 1; }
+
+.popup h3 { margin: 0 0 4px; font-size: 14px; }
+.popup table { border-collapse: collapse; font-size: 12px; }
+.popup td { padding: 1px 0; }
+.popup td.rotulo { color: var(--tinta-fraca); padding-right: 10px; }
+
+.creditos-mapa { font-size: 11px; color: var(--tinta-fraca); }
